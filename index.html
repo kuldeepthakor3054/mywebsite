@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuldeep - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loader">
+    <h2>Welcome to My Website...</h2>
+    <div class="spinner"></div>
+</div>
+
+
+    <nav>
+        <h2>Kuldeep</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+			<button onclick="toggleMode()">Change Theme</button>
+			<a href="about.html">About Me</a>
+			<a href="skills.html">My Skills</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+
+        <img src="./kuldeep.webp" alt="Kuldeep Photo">
+        
+        <h1 id="typing-text"></h1>
+
+        <h1>Hello, I am Kuldeep</h1>
+
+        <h2>I'm a Web Developer</h2>
+
+        <p>Welcome to my personal portfolio website.</p>
+
+        <a class="btn" href="#about">About Me</a>
+
+    </section>
+	
+<section id="slider-section">
+    <h2>My Image Slider</h2>
+
+    <div class="slider">
+        <img id="slideImage"
+             src="https://picsum.photos/id/1015/600/300"
+             alt="My Slider Image">
+    </div>
+
+    <button onclick="previousSlide()">Previous</button>
+    <button onclick="nextSlide()">Next</button>
+	
+<section id="visitor-section">
+    <h2>Website Visitor Counter</h2>
+
+    <div id="visitor-count">0</div>
+
+    <p>Welcome to my website!</p>
+</section>
+
+</section>
+
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Kuldeep.
+            I am learning web development.
+            I love creating beautiful websites.
+        </p>
+    </section>
+
+    
+<section id="skills">
+    <h2>My Skills</h2>
+     
+<h2>My Skill Progress</h2>
+
+<div class="skill">
+    <p>HTML - 90%</p>
+    <div class="progress">
+        <div class="progress-fill html"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <p>CSS - 75%</p>
+    <div class="progress">
+        <div class="progress-fill css"></div>
+    </div>
+</div>
+
+<div class="skill">
+    <p>JavaScript - 60%</p>
+    <div class="progress">
+        <div class="progress-fill js"></div>
+    </div>
+</div>
+
+	 <input
+    type="text"
+    id="searchBox"
+    placeholder="Search your project..."
+    onkeyup="searchProjects()"
+>
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Website Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Website Design</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Website Functionality</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="clock-section">
+    <h2>My Digital Clock</h2>
+
+    <div id="clock">00:00:00</div>
+
+    <button onclick="welcomeUser()">
+        Welcome Me
+    </button>
+
+    <h3 id="message"></h3>
+</section>
+
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>My First Website</h3>
+            <p>This is my first HTML project.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Calculator</h3>
+            <p>I created a calculator using JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>My Portfolio</h3>
+            <p>This is my personal portfolio website.</p>
+        </div>
+
+    </div>
+</section>
+
+    
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>You can contact me here!</p>
+
+    <a class="contact-btn"
+       href="https://wa.me/91XXXXXXXXXX"
+       target="_blank">
+       WhatsApp Me
+    </a>
+
+    <a class="contact-btn"
+       href="https://instagram.com/@kuldeep_thakor
+	   _4_0_1_2"
+       target="_blank">
+       Instagram
+    </a>
+	
+<h2>Contact Me</h2>
+
+<form id="contactForm" onsubmit="sendMessage(event)">
+
+    <input type="text" id="userName"
+        placeholder="Enter Your Name" required>
+
+    <br><br>
+
+    
+<input
+    type="email"
+    id="userEmail"
+    placeholder="Enter Your Email"
+    required
+>
+
+
+    <br><br>
+
+    <textarea id="userMessage"
+        placeholder="Write Your Message"
+        required></textarea>
+
+    <br><br>
+
+    <button type="submit">Send Message</button>
+
+</form>
+
+<h3 id="formResult"></h3>
+
+
+</section>
+<section id="login-section">
+    <h2>My Login Page</h2>
+
+    <form onsubmit="loginUser(event)">
+        <input
+            type="text"
+            id="loginName"
+            placeholder="Enter Your Name"
+            required
+        >
+
+        <input
+            type="password"
+            id="loginPassword"
+            placeholder="Enter Demo Password"
+            required
+        >
+
+        <button type="submit">Login</button>
+    </form>
+
+    <h3 id="loginResult"></h3>
+</section>
+
+    <footer>
+        <p>© 2026 Kuldeep. All Rights Reserved.</p>
+    </footer>
+
+
+<button onclick="sayHello()">Say Hello</button>
+
+<button onclick="changeColor()">Change Background</button>
+
+<script src="script.js"></script>
+<button id="topBtn" onclick="goToTop()">
+    ⬆ Top
+</button>
+
+
+<section id="calculator">
+    <h2>My Calculator</h2>
+
+    <input type="number" id="num1" placeholder="First Number">
+
+    <input type="number" id="num2" placeholder="Second Number">
+
+    <br><br>
+
+    <button onclick="calculate('+')">+</button>
+    <button onclick="calculate('-')">-</button>
+    <button onclick="calculate('*')">×</button>
+    <button onclick="calculate('/')">÷</button>
+
+    <h3 id="answer">Answer: 0</h3>
+</section>
+
+<section id="todo-section">
+    <h2>My To-Do List</h2>
+
+    <input type="text" id="taskInput"
+        placeholder="Enter your task">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+</section>
+
+<footer class="my-footer">
+
+    <h2>Kuldeep's Website</h2>
+
+    <p>Thank you for visiting my website!</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+    </div>
+
+    <p>
+        Copyright © 2026 Kuldeep.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>
